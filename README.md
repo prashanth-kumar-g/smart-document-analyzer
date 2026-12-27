@@ -36,7 +36,6 @@
 - **Build Tool:** Apache Maven
 - **PDF Processing:** Apache PDFBox 3.0.7
 - **Office Processing:** Apache POI 5.5.1
-- **IDE:** Visual Studio Code
 
 ---
 
