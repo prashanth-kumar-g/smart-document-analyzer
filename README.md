@@ -33,9 +33,9 @@
 
 - **Language:** Java 21
 - **UI Framework:** Java Swing with FlatLaf 3.7
-- **Build Tool:** Apache Maven
 - **PDF Processing:** Apache PDFBox 3.0.7
 - **Office Processing:** Apache POI 5.5.1
+- **Build Tool:** Apache Maven
 
 ---
 
